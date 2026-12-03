@@ -8,18 +8,28 @@ on:
 jobs:
   update:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
-      - uses: actions/checkout@v4
-      
-      - name: Copy reports
-        run: |
-          cp /home/kenny/.hermes/cron/output/report_latest.html .
-          cp /home/kenny/.hermes/cron/output/time_series_chart.html .
-          
-      - name: Commit and push
+      - name: Configure Git
         run: |
           git config user.name "chenni037-hash"
           git config user.email "chenni037@gmail.com"
-          git add -A
-          git commit -m "Auto-update: $(date +'%Y-%m-%d %H:%M:%S')" || exit 0
-          git push origin main
+      
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      - name: List HTML files
+        run: |
+          ls -la *.html
+      
+      - name: Commit and push reports
+        run: |
+          # 檢查是否有變更
+          if git diff --quiet; then
+            echo "無新變更，跳過提交"
+          else
+            git add -A
+            git commit -m "Auto-update: $(date +'%Y-%m-%d %H:%M:%S')"
+            git push origin main
+          fi
