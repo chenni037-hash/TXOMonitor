@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>臺指期/選擇權 V2.4 監控報告</title>
+    <style>
+        body {font-family: 'Microsoft JhengHei', 'Arial', sans-serif; margin: 0; padding: 20px; background: #f5f7fa; color: #333;}
+        .container {max-width: 1200px; margin: 0 auto;}
+        h1, h2, h3 {color: #2c3e50;}
+        .header {background: white; padding: 20px; border-radius: 8px; margin-bottom: 20px; box-shadow: 0 2px 4px rgba(0,0,0,0.1);}
+        .summary {display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 15px; margin: 20px 0;}
+        .card {background: white; padding: 15px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); text-align: center;}
+        .card .number {font-size: 2em; font-weight: bold; color: #3498db;}
+        .card .label {font-size: 0.9em; color: #666; margin-top: 5px;}
+        .alert-card {border-left: 4px solid e74c3c;}
+        .info-card {border-left: 4px solid 27ae60;}
+        .table {width: 100%; border-collapse: collapse; margin: 20px 0;}
+        .table th, .table td {border: 1px solid #ddd; padding: 10px; text-align: left;}
+        .table th {background: #2c3e50; color: white;}
+        .table tr:nth-child(even) {background: #f8f9fa;}
+        .log-entry {background: #f1f2f6; padding: 10px; margin: 5px 0; border-radius: 4px; font-family: 'Consolas', monospace; font-size: 0.85em;}
+        .badge {display: inline-block; padding: 3px 8px; border-radius: 4px; font-size: 0.75em; font-weight: bold;}
+        .badge-level1 {background: #e74c3c; color: white;}
+        .badge-level2 {background: #f39c12; color: white;}
+        .badge-level3 {background: #9b59b6; color: white;}
+        .footer {margin-top: 30px; padding-top: 20px; border-top: 1px solid #ddd; font-size: 0.8em; color: #7f8c8d;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>臺指期/選擇權 V2.4 監控報告</h1>
+        
+        <div class="header">
+            <div class="summary">
+                <div class="card alert-card">
+                    <div class="number">26</div>
+                    <div class="label">Level 1 警報</div>
+                </div>
+                <div class="card info-card">
+                    <div class="number">26</div>
+                    <div class="label">Level 2 機會</div>
+                </div>
+                <div class="card info-card">
+                    <div class="number">26</div>
+                    <div class="label">Level 3 訊號</div>
+                </div>
+                <div class="card">
+                    <div class="number">183</div>
+                    <div class="label">監控週期</div>
+                </div>
+            </div>
+        </div>
+
+        <h2>Level 1: 重大行情警報</h2><p>偵測到 26 個 Level 1 警報</p><div class="log-entry"><strong>Level 1 重大行情警報</strong></div><div class="log-entry"><strong>Level 2 BC/BP 觀察狀態</strong></div><h2>Level 2: BC／BP 機會觀察</h2><p>偵測到 26 個 BC/BP 機會觀察中</p><h2>Level 3: 進場訊號確認</h2><p>偵測到 26 個進場訊號</p><h2>市場數據概覽</h2><p>最新報價: N/A</p><h2>最近活動</h2><div class="table"><thead><tr><th>時間</th><th>等級</th><th>事件</th><th>狀態</th></tr></thead><tbody><tr><td>12/02 23:01</td><td class="badge badge-level1">Level 1</td><td>Level 1 事件檢測</td><td>無事件</td></tr><tr><td>12/02 23:01</td><td class="badge badge-level2">Level 2</td><td>Level 2 機會觀察</td><td>無機會</td></tr><tr><td>12/02 23:01</td><td class="badge badge-level3">Level 3</td><td>Level 3 進場訊號</td><td>無訊號</td></tr></tbody></div><div class="footer"><p>報告來源：公開網頁數據 (Yahoo Finance, MoneyDJ, ToAlpha 等)</p><p>免責聲明：本報告僅供監控參考，不構成投資建議。交易前請自行複核券商即時報價。</p><p>最後更新: 2026/12/02 23:01:00</p></div></div></body></html>
