@@ -11,13 +11,13 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
       - name: Configure Git
         run: |
           git config user.name "chenni037-hash"
           git config user.email "chenni037@gmail.com"
-      
-      - name: Checkout repository
-        uses: actions/checkout@v4
       
       - name: List HTML files
         run: |
